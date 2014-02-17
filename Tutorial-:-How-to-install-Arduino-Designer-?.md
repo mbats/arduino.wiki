@@ -26,6 +26,7 @@ The UI of the Arduino Designer defines no menu, just one toolbar with 4 differen
 In Arduino Designer, you will have to set the path of the Arduino IDE.
 
 Go to the `Preferences` menu : 
+
 ![Preferences menu](https://github.com/mbats/arduino/blob/master/documents/images/Preferences_Menu.png?raw=true)
 
 Set the path to the Arduino IDE folder which contains the `arduino` executable:
