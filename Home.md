@@ -2,6 +2,6 @@ The intent with **Arduino Designer** is to provide an easy way to program Arduin
 
 These plugins are released under the EPL Open-Source License.
 
-* [Download](https://github.com/mbats/arduino/wiki/Download)
+* [Installation](https://github.com/mbats/arduino/wiki/Installation)
 * [Documentation](https://github.com/mbats/arduino/wiki/Documentation)
 * [Get involved](https://github.com/mbats/arduino/wiki/Get-involved)
