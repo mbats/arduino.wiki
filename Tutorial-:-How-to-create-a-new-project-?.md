@@ -50,5 +50,5 @@ When the sketch is valid, a new icon is available on the Dashboard, double click
 ![Dashboard_Upload](https://github.com/mbats/arduino/blob/master/documents/images/Dashboard_Upload.png?raw=true)
 
 # Navigate
-It is possible to navigate between the different representation from the `Dashboard` or from the toolbar buttons :
+It is possible to navigate between the different representations from the `Dashboard` or from the toolbar buttons :
 ![Toolbar](https://github.com/mbats/arduino/blob/master/documents/images/Toolbar.png?raw=true)
