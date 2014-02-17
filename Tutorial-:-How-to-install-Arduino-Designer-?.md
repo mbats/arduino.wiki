@@ -24,5 +24,5 @@ In Arduino Designer, you will have to set the path of the Arduino IDE.
 Go to the `Preferences` menu : 
 TODO add Screenshot
 
-Set the path to the Arduino IDE folder:
+Set the path to the Arduino IDE folder (the folder which contains the `arduino` executable):
 TODO add Screenshot
