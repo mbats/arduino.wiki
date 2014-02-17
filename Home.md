@@ -1,1 +1,7 @@
-Welcome to the arduino wiki!
+The intent with **Arduino Designer** is to provide an easy way to program Arduino board thanks to a graphical language.
+
+These plugins are released under the EPL Open-Source License.
+
+* [Download](https://github.com/mbats/arduino/wiki/Download)
+* [Documentation](https://github.com/mbats/arduino/wiki/Documentation)
+* [Get involved](https://github.com/mbats/arduino/wiki/Get_involved)
