@@ -9,6 +9,7 @@ Then extract the zip file and launch the `arduino` executable :
 ![Arduino IDE Executable](https://github.com/mbats/arduino/blob/master/documents/images/Arduino_IDE_Launcher.png?raw=true)
 
 If the Arduino IDE is well installed, you will see :
+
 ![Arduino IDE](https://github.com/mbats/arduino/blob/master/documents/images/Arduino_IDE.png?raw=true)
 
 Close the Arduino IDE.
