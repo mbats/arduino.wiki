@@ -9,8 +9,11 @@ A new dialog opens. Enter a name for your project and set the location if necess
 
 # Dashboard
 The Dashboard opens automatically. The dashboard helps the user by indicating what is the next step in the process development. There are three steps to follow :
+
 1. **Describe the hardware** platform and the connected hardware modules : the user must define the hardware platform he is using and the different sensors and actuators he connects to the Arduino. This is done by defining _platforms_, _modules_ and _wires_ thanks to the tools available in the palette of the Hardware representation.
+
 2. **Describe the software** : Then the user must write the sketch (in Arduino speak, a program) that describes the behavior that the hardware platform should have. This description is done using a simple graphical block-based language. With this graphical language it is possible to create instructions like while, repeat or if instructions, which introduces kids to the basic control structures of most programming languages. It is also possible to use functions like delay, to reference hardware modules, to create variables and constants and use some mathematical operators. The language included in the first prototype remains close to the text-based Arduino language, providing a direct connection between the graphical representation and the textual representation of a program.
+
 3. **Upload the software to the target** : And finally, to run the software on the hardware platform, the user simply has to upload the sketch to the target thanks to the upload button available in the toolbar or from the dashboard.
 
 # Hardware
