@@ -49,6 +49,6 @@ The sketch is valid when the loop is closed.
 When the sketch is valid, a new icon is available on the Dashboard, double click to `Upload` the code to the Arduino board.
 ![Dashboard_Upload](https://github.com/mbats/arduino/blob/master/documents/images/Dashboard_Upload.png?raw=true)
 
-
-
 # Navigate
+It is possible to navigate between the different representation from the `Dashboard` or from the toolbar buttons :
+![Toolbar](https://github.com/mbats/arduino/blob/master/documents/images/Toolbar.png?raw=true)
