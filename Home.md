@@ -4,4 +4,4 @@ These plugins are released under the EPL Open-Source License.
 
 * [Download](https://github.com/mbats/arduino/wiki/Download)
 * [Documentation](https://github.com/mbats/arduino/wiki/Documentation)
-* [Get involved](https://github.com/mbats/arduino/wiki/Get_involved)
+* [Get involved](https://github.com/mbats/arduino/wiki/Get-involved)
