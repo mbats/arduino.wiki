@@ -7,6 +7,7 @@ First step is to [download and install the Arduino IDE](http://arduino.cc/en/Mai
 # Install Arduino Designer
 
 Then, download Arduino Designer from : ????.
+
 Extract the tarball, and run the arduinodesigner command to start it.
 
 In Arduino Designer, you will have to add the path to the Arduino IDE.
