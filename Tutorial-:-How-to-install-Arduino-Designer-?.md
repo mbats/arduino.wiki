@@ -1,6 +1,6 @@
 This tutorial describes how to setup the Arduino Designer.
 
-# Arduino IDE
+#  Install the Arduino IDE
 
 First step is to [download and install the Arduino IDE](http://arduino.cc/en/Main/Software#.UwHPp44cYyQ).
 Download the zip according to your operating system. 
@@ -13,7 +13,7 @@ TODO
 
 Close the Arduino IDE.
 
-# Install Arduino Designer
+# Install the Arduino Designer
 
 Next step is to download the Arduino Designer : ????.
 
