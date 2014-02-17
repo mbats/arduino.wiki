@@ -18,7 +18,7 @@ Close the Arduino IDE.
 Next step is to download the Arduino Designer : ????.
 
 Extract the zip, and run the `arduinodesigner` executable to start it.
-![Arduino Designer Executable](https://github.com/mbats/arduino/blob/master/documents/images/ArduinoDesigner_Launcher.png)
+![Arduino Designer Executable](https://github.com/mbats/arduino/blob/master/documents/images/ArduinoDesigner_Launcher.png?raw=true)
 
 The UI of the Arduino Designer defines no menu, just one toolbar with 4 different buttons to : manage the project, define the hardware modules used and to define the software that would be uploaded on the hardware platform.
 
