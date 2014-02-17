@@ -16,12 +16,15 @@ A new kind of diagram opens to describe the hardware that would be connected to 
 ![Hardware](https://github.com/mbats/arduino/blob/master/documents/images/Hardware.png?raw=true)
 
 First, select the `Platform`.
+
 ![Hardware_Platform_Dialog](https://github.com/mbats/arduino/blob/master/documents/images/Hardware_Platform_Dialog.png?raw=true)
 
 Then select the `Modules`.
+
 ![Hardware_Modules_Dialog](https://github.com/mbats/arduino/blob/master/documents/images/Hardware_Modules_Dialog.png?raw=true)
 
 And finally connect the Modules to the Platform `pins`.
+
 ![Hardware_Blinking_LED](https://github.com/mbats/arduino/blob/master/documents/images/Hardware_Blinking_LED.png?raw=true)
 
 # Sketch
