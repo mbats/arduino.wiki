@@ -20,7 +20,9 @@ Next step is to download the Arduino Designer : ????.
 Extract the zip, and run the `arduinodesigner` executable to start it.
 
 In Arduino Designer, you will have to set the path to the Arduino IDE.
+
 Go to the preferences menu : 
 TODO add Screenshot
+
 Select the path to the Arduino IDE folder:
 TODO add Screenshot
