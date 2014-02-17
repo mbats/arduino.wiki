@@ -30,4 +30,4 @@ Go to the `Preferences` menu :
 ![Preferences menu](https://github.com/mbats/arduino/blob/master/documents/images/Preferences_Menu.png?raw=true)
 
 Set the path to the Arduino IDE folder which contains the `arduino` executable:
-TODO Preferences dialog
+![Preferences dialog](https://github.com/mbats/arduino/blob/master/documents/images/Preferences_Dialog.png?raw=true)
