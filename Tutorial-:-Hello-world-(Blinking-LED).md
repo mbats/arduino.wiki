@@ -19,8 +19,8 @@ For the sketch, blinking an LED means :
 * wait again
 * set the blue LED to `OFF`
 * loop...
-
+gf
 ![Blinking LED Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Blinking_LED_Sketch.png?raw=true)
 
 # Upload
-Finally, click on the Upload button from the toolbar to upload the code to the Arduino board.
+Finally, click on the `Upload` button from the toolbar to upload the code to the Arduino board.
