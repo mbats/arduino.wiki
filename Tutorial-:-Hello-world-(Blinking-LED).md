@@ -6,6 +6,7 @@ In this tutorial we will see how to create a blinking LED with the Arduino Desig
 In this example we use the [Arduino Uno](http://www.dfrobot.com/index.php?route=product/product&product_id=766#.UwJH744cYyQ) platform and hardware components from the [DFRobot Ardublock kit](http://www.dfrobot.com/index.php?route=product/product&product_id=766#.UwJH744cYyQ).
 
 The hardware is defined as below :
+
 ![Blinking LED Hardware](https://github.com/mbats/arduino/blob/master/documents/images/Example_Blinking_LED_Hardware.png?raw=true)
 
 The `DFRduino Uno R3` platform is used and the `blue LED` module is connected to the pin `13` of the Arduino board.
