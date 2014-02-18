@@ -15,7 +15,7 @@ The `DFRduino Uno R3` platform is used, the `white LED` module is connected to t
 
 In the sketch, we use the white LED as a Level module.
 
-![Fading LED Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Fading LED_Sketch.png?raw=true)
+![Fading LED Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Fading_LED_Sketch.png?raw=true)
 
 # Upload
 Finally, click on the `Upload` button from the toolbar to upload the code to the Arduino board.
