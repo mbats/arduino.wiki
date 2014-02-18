@@ -13,10 +13,10 @@ The `DFRduino Uno R3` platform is used and the `blue LED` module is connected to
 # Sketch
 
 For the sketch, blinking an LED means : 
-* wait a certain delay
-* set the blue LED to ON
+* wait a certain `delay`
+* set the blue LED to `ON`
 * wait again
-* set the blue LED to OFF
+* set the blue LED to `OFF`
 * loop...
 
 ![Blinking LED Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Blinking_LED_Sketch.png?raw=true)
