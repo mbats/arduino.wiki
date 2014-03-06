@@ -24,3 +24,6 @@ For the sketch, blinking an LED means :
 
 # Upload
 Finally, click on the `Upload` button from the toolbar to upload the code to the Arduino board.
+
+
+The source of this example are available in: [https://github.com/mbats/arduino/tree/master/examples/fr.obeo.dsl.arduino.examples.helloworld](https://github.com/mbats/arduino/tree/master/examples/fr.obeo.dsl.arduino.examples.helloworld)
