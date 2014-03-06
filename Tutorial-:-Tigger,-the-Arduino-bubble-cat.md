@@ -26,7 +26,7 @@ In the sketch, we use the LEDs as Status modules.
 
 ![Tigger necklace Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Necklace_Sketch.png?raw=true)
 
-# Upload
+## Upload
 Finally, click on the `Upload` button from the toolbar to upload the code to the Arduino board. When you pushed the nose, the necklace is blinking.
 
 The source of this example are available in :
@@ -48,7 +48,7 @@ Digital pin : 4 = Infrared (GND = green, VCC = red, D = yellow), 9 = Tail servo 
 ## Sketch
 ![Tigger tail Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Tail_Sketch.png?raw=true)
 
-# Upload
+## Upload
 Finally, click on the `Upload` button from the toolbar to upload the code to the Arduino board. When you show something like a fish to the cat, his tail is moving.
 
 The source of this example are available in :
@@ -69,7 +69,7 @@ Digital pin : 7 = Fan (GND = orange, VCC, D = white), 8 = Bubble servo motor(GND
 ## Sketch
 ![Tigger bubble Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Bubble_Sketch.png?raw=true)
 
-# Upload
+## Upload
 Finally, click on the `Upload` button from the toolbar to upload the code to the Arduino board. When you whistle near the cat ear, the bubble machine starts and your cat farts bubbles.
 
 The source of this example are available in :
