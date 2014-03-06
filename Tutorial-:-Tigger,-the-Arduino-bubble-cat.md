@@ -19,23 +19,7 @@ The hardware is defined as below :
 ![Tigger necklace Hardware](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Necklace_Hardware.png?raw=true)
 
 The `DFRduino Uno R3` platform is used, the `push button` is connected to the digital pin `0`, the `blue LED`, `white LED`, `red LED` modules are connected to the digital pins `13`, `11`, `12` of the Arduino board.
-Digital pin :
-0 = Push button
-	GND = black
-	VCC = red
-	D = green
-11 = White LED
-	GND = black
-	VCC = red
-	D = green
-12 = Red LED
-	GND = black
-	VCC = red
-	D = green		
-13 = Blue LED
-	GND = black
-	VCC = red
-	D = green
+Digital pin : 0 = Push button(GND = black, VCC = red, D = green), 11 = White LED (GND = black, VCC = red, D = green), 12 = Red LED (GND = black, VCC = red, D = green), 13 = Blue LED (GND = black, VCC = red, D = green)
 
 ## Sketch
 In the sketch, we use the LEDs as Status modules.
@@ -59,15 +43,7 @@ The hardware is defined as below :
 ![Tigger tail Hardware](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Tail_Hardware.png?raw=true)
 
 The `DFRduino Uno R3` platform is used, the `infrared sensor` is connected to the digital pin `4`, the `servo motor` is connected to the digital pin `9` of the Arduino board.
-Digital pin :
-4 = Infrared
-	GND = green 
-	VCC = red
-	D = yellow
-9 = Tail servo motor
-	GND = brown
-	VCC = red
-	D = orange
+Digital pin : 4 = Infrared (GND = green, VCC = red, D = yellow), 9 = Tail servo motor (GND = brown, VCC = red, D = orange)
 
 ## Sketch
 ![Tigger tail Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Tail_Sketch.png?raw=true)
@@ -88,19 +64,7 @@ The hardware is defined as below :
 ![Tigger bubble Hardware](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Bubble_Hardware.png?raw=true)
 
 The `DFRduino Uno R3` platform is used, the `fan` is connected to the digital pin `7`, the `servo motor` is connected to the digital pins `8` of the Arduino board.
-Digital pin :
-7 = Fan
-	GND = orange
-	VCC
-	D = white
-8 = Bubble servo motor
-	GND = brown
-	VCC = red
-	D = orange
-13 = Blue LED
-	GND = black
-	VCC = red
-	D = green
+Digital pin : 7 = Fan (GND = orange, VCC, D = white), 8 = Bubble servo motor(GND = brown, VCC = red, D = orange), 13 = Blue LED (GND = black, VCC = red, D = green)
 
 ## Sketch
 ![Tigger bubble Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Bubble_Sketch.png?raw=true)
