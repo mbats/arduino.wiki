@@ -19,3 +19,7 @@ In the sketch, we use the blue LED as a Level module and we connect the push but
 
 # Upload
 Finally, click on the `Upload` button from the toolbar to upload the code to the Arduino board.
+
+
+The source of this example are available in :
+[https://github.com/mbats/arduino/tree/master/examples/fr.obeo.dsl.arduino.examples.simpleinput](https://github.com/mbats/arduino/tree/master/examples/fr.obeo.dsl.arduino.examples.simpleinput)
