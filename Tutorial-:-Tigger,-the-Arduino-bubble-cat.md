@@ -64,7 +64,7 @@ The hardware is defined as below :
 ![Tigger bubble Hardware](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Bubble_Hardware.png?raw=true)
 
 The `DFRduino Uno R3` platform is used, the `fan` is connected to the digital pin `7`, the `servo motor` is connected to the digital pins `8` of the Arduino board.
-Digital pin : 7 = Fan (GND = orange, VCC, D = white), 8 = Bubble servo motor(GND = brown, VCC = red, D = orange), 13 = Blue LED (GND = black, VCC = red, D = green)
+Digital pin : 7 = Fan (GND = orange, VCC, D = white), 8 = Bubble servo motor(GND = brown, VCC = red, D = orange), 13 = Blue LED (GND = black, VCC = red, D = green). As the fan needs 12v and the Arduino could provide only 5v, we added a battery and a small circuit to energize the fan (inside the orange box in the video). 
 
 ## Sketch
 ![Tigger bubble Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Example_Tigger_Bubble_Sketch.png?raw=true)
