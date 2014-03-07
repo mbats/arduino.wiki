@@ -8,3 +8,10 @@ This page references all the documentation available about Arduino Designer.
 * [Fading light](https://github.com/mbats/arduino/wiki/Tutorial-:-Fading-light)
 * Create and use [functions](https://github.com/mbats/arduino/wiki/Tutorial-:-Create-and-use-functions)
 * [Tigger](https://github.com/mbats/arduino/wiki/Tutorial-:-Tigger,-the-Arduino-bubble-cat) : the Arduino bubble cat
+
+# Presentation
+The Arduino Designer was presented at many conferences : 
+- EclipseCon Europe 2013 [slides](http://www.eclipsecon.org/europe2013/sites/eclipsecon.org.europe2013/files/econ_eu_2013_sirius_arduino.pdf)
+- Eclipse DemoCamp Toulouse 2013 [video in french](http://parleys.com/play/52a736cee4b0e619540cc4a0/chapter40/about)
+- EclipseCon NA 2014
+...
