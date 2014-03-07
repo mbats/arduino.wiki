@@ -15,8 +15,8 @@ Arduino Designer uses GitHub to [track issues](https://github.com/mbats/arduino/
 Arduino Designer's code and documentation is hosted on Github. It's easy to get the code and build Arduino Designer from source. Just clone our repository, make your changes and send us a [pull-request](https://help.github.com/articles/using-pull-requests).
 
 To contribute to the code, after cloning the repository just import in your Eclipse all the projects available from the [plugins](https://github.com/mbats/arduino/tree/master/plugins) and [releng](https://github.com/mbats/arduino/tree/master/plugins) folders.
-In the releng folder, the project [fr.obeo.dsl.arduino.target](https://github.com/mbats/arduino/tree/master/releng/fr.obeo.dsl.arduino.target) provides the Target Platform used to develop the Arduino Designer, set it as TP in your workspace.
-Then all the code is available from the projects in the plugins folder : 
+In the `releng` folder, the project [fr.obeo.dsl.arduino.target](https://github.com/mbats/arduino/tree/master/releng/fr.obeo.dsl.arduino.target) provides the Target Platform used to develop the Arduino Designer, set it as TP in your workspace.
+Then all the code is available from the projects in the `plugins` folder : 
 - [fr.obeo.dsl.arduino](https://github.com/mbats/arduino/tree/master/plugins/fr.obeo.dsl.arduino) defines the Arduino metamodel
 - [fr.obeo.dsl.arduino.edit](https://github.com/mbats/arduino/tree/master/plugins/fr.obeo.dsl.arduino.edit) EMF edit project from the Arduino metamodel
 - [fr.obeo.dsl.arduino.editor](https://github.com/mbats/arduino/tree/master/plugins/fr.obeo.dsl.arduino.editor) EMF editor for the Arduino metamodel
