@@ -16,7 +16,7 @@ Close the Arduino IDE.
 
 # Install the Arduino Designer
 
-Next step is to download the Arduino Designer : ????.
+Next step is to download the [Arduino Designer](https://github.com/mbats/arduino/wiki/Download).
 
 Extract the zip, and run the `arduinodesigner` executable to start it.
 ![Arduino Designer Executable](https://github.com/mbats/arduino/blob/master/documents/images/ArduinoDesigner_Launcher.png?raw=true)
