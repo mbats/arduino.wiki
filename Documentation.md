@@ -13,5 +13,7 @@ This page references all the documentation available about Arduino Designer.
 The Arduino Designer was presented at many conferences : 
 - EclipseCon Europe 2013 [slides](http://www.eclipsecon.org/europe2013/sites/eclipsecon.org.europe2013/files/econ_eu_2013_sirius_arduino.pdf)
 - Eclipse DemoCamp Toulouse 2013 [video in french](http://parleys.com/play/52a736cee4b0e619540cc4a0/chapter40/about)
-- EclipseCon NA 2014
+- [EclipseCon NA 2014](https://www.eclipsecon.org/na2014/session/turning-eclipse-arduino-programming-platform-kids)
+- Eclipse Day Florence 2014 [video in english](http://www.rcp-vision.com/melanie-bats-edf-2014-2/)
+- [EclipseCon NA 2015](https://www.eclipsecon.org/na2015/session/arduino-designer-making): This session explains how it was developed.
 ...
