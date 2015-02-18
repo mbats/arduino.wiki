@@ -5,7 +5,7 @@ This tutorial describes how to setup the Arduino Designer.
 First step is to [download and install the Arduino IDE](http://arduino.cc/en/Main/Software#.UwHPp44cYyQ).
 Download the zip according to your operating system.
 
-_Pay attention in order that Arduino Designer works on Windows please install the older version 1.0.5 of the Arduino IDE._
+_Pay attention in order that Arduino Designer works on Windows please install the [older version 1.0.5](http://arduino.cc/en/Main/OldSoftwareReleases) of the Arduino IDE._
 
 Then extract the zip file in order that there is _**no space**_ in the path (C:\Arduino or /home/melanie/Arduino).
 
