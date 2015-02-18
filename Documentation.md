@@ -16,5 +16,4 @@ The Arduino Designer was presented at many conferences :
 - [EclipseCon NA 2014](https://www.eclipsecon.org/na2014/session/turning-eclipse-arduino-programming-platform-kids)
 - Eclipse Day Florence 2014 [video in english](http://www.rcp-vision.com/melanie-bats-edf-2014-2/)
 - [EclipseCon NA 2015](https://www.eclipsecon.org/na2015/session/arduino-designer-making): This session explains how it was developed.
-
-...
+-...
