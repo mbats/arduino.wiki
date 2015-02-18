@@ -17,7 +17,7 @@ The `Dashboard` opens automatically. The dashboard helps the user by indicating 
 3. **Upload the software to the target** : And finally, to run the software on the hardware platform, the user simply has to upload the sketch to the target thanks to the upload button available in the toolbar or from the dashboard.
 
 # Hardware
-From the `Dashboard`, double click on the bug to describe the hardware.
+From the `Dashboard`, click on the bug to describe the hardware.
 ![Dashboard New Hardware](https://github.com/mbats/arduino/blob/master/documents/images/Dashboard_New_Hardware.png?raw=true)
 
 A new kind of diagram opens to describe the hardware that would be connected to the Arduino board.
@@ -36,7 +36,7 @@ And finally connect the Modules to the Platform `pins`.
 ![Hardware_Blinking_LED](https://github.com/mbats/arduino/blob/master/documents/images/Hardware_Blinking_LED.png?raw=true)
 
 # Sketch
-When the Hardware definition is valid (since one module is connected to the platofrm), a new icon is available from the Dashboard. Double-click on the computer to create a new sketch.
+When the Hardware definition is valid (since one module is connected to the platofrm), a new icon is available from the Dashboard. Click on the computer to create a new sketch.
 ![Dashboard_New_Sketch](https://github.com/mbats/arduino/blob/master/documents/images/Dashboard_New_Sketch.png?raw=true)
 
 Create a sketch by using the tool available from the palette.
