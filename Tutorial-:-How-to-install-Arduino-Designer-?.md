@@ -36,8 +36,10 @@ Go to the `Preferences` :
 
 Set the path to the Arduino IDE folder which contains the `arduino` executable:
 ![Preferences dialog](https://github.com/mbats/arduino/blob/master/documents/images/Preferences_Dialog.png?raw=true)
+
 And define also the Arduino serial port. Common values are:
-* Windows: COM3
-* Linux: /dev/ttyACM0 or /dev/ttyACM1
-* Mac: /dev/tty.usbmodem621
+* Windows: `COM3`
+* Linux: `/dev/ttyACM0` or `/dev/ttyACM1`
+* Mac: `/dev/tty.usbmodem621`
+
 See also the [Arduino FAQ](http://arduino.cc/en/guide/troubleshooting#toc1) for more details on how to find which serial port should be used.
