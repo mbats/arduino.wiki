@@ -17,5 +17,5 @@ The Arduino Designer was presented at many conferences :
 - Eclipse Day Florence 2014 [video in english](http://www.rcp-vision.com/melanie-bats-edf-2014-2/)
 - [EclipseCon NA 2015](https://www.eclipsecon.org/na2015/session/arduino-designer-making): This session explains how it was developed.
 - [EclipseCon EU 2015](https://www.eclipsecon.org/europe2015/session/breathe-life-your-designer): This session explains how we contribute a debugger to the Arduino Designer.
-- [SiriusCon EU 2015](https://www.eclipsecon.org/europe2015/session/breathe-life-your-designer): This session explains how we contribute a debugger to the Arduino Designer & how we applied the same methodology to xCapella during the [GEMOC ANR project](http://gemoc.org/ins/).
+- [SiriusCon EU 2015](http://fr.slideshare.net/melbats/siriuscon-2015-breathe-life-into-your-designer): This session explains how we contribute a debugger to the Arduino Designer & how we applied the same methodology to Capella during the [GEMOC ANR project](http://gemoc.org/ins/).
 - ...
