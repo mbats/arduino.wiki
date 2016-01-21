@@ -1,4 +1,4 @@
-The Sirius Animator has been used in an experimental branch of Arduino Designer to bring instant feedback on a given design without having to compile and deploy the program on the Arduino target.
+The Sirius Animator has been used in an [experimental branch](https://github.com/mbats/arduino/tree/simulator) of Arduino Designer to bring instant feedback on a given design without having to compile and deploy the program on the Arduino target.
 
 The code of the Sirius Animator framework is available on [Sirius Lab](https://eclipse.org/sirius/lab.html) repository : [https://github.com/SiriusLab/ModelDebugging](https://github.com/SiriusLab/ModelDebugging)
 
